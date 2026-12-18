@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.willarcondicionado.com.br/sitemap.xml
+Sitemap: https://willarcondicionado.com.br/sitemap.xml
